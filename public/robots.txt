@@ -1,0 +1,40 @@
+User-agent: * 
+
+Disallow: /login
+Disallow: /forgot-password
+
+# Disallow User Dashboard & Account Pages
+Disallow: /users/
+Disallow: /users/dashboard
+Disallow: /users/add-new-sim
+Disallow: /users/payments
+Disallow: /users/profile
+Disallow: /users/change-password
+Disallow: /users/barcode
+Disallow: /users/topup-esim
+
+# Disallow All Add-SIM Detail Pages
+Disallow: /users/add-sim-detail/
+
+# Disallow Influencer Pages
+Disallow: /influencer/
+Disallow: /influencer/dashboard
+Disallow: /influencer/registrations
+Disallow: /influencer/esims
+Disallow: /influencer/payments
+Disallow: /influencer/profile
+Disallow: /influencer/change-password
+
+
+# Allow specific pages
+Allow: /
+Allow: /what-an-esim
+Allow: /partnership
+Allow: /about
+Allow: /contact-us
+Allow: /faq
+
+
+
+# Sitemap location
+Sitemap: https://baztel.co/sitemap.xml
